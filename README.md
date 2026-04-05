@@ -1,0 +1,46 @@
+♻️ RePlastix Innovations – Salesforce Inventory Automation
+
+This project demonstrates how RePlastix Innovations leverages Salesforce CRM to automate recycled plastic inventory management using Apex, Triggers, and Flows. The implementation helps prevent stock shortages, streamline restocking, and enhance cross-team communication through email automation.
+
+📁 Project Structure
+📄 InventoryManager.apex – Core Apex class for handling stock reduction and restock approval logic.
+📄 UpdateStockAfterOrder.trigger – Trigger to handle order-based stock deduction.
+📄 UpdateStockAfterRestockApproval.trigger – Trigger to handle restock updates and notify stakeholders.
+📄 EmailNotificationHelper.apex – Sends email notifications to warehouse team upon restock approval.
+🧪 InventoryManagerTest.apex – Test class covering 100% of logic with realistic order/restock scenarios.
+📄 Salesforce_Project_Documentation.docx – Complete technical and functional documentation including ER diagram, UI walkthrough, use case, security model, and screenshots.
+💡 Use Case
+A Sales Rep places a new order.
+
+The system checks stock availability:
+
+If stock is enough → deducts quantity.
+If stock is low → automatically creates a Restock Request.
+A Manager approves the Restock Request.
+
+The system:
+
+Updates stock.
+Sends an email to the warehouse team.
+⚙️ Technologies Used
+Salesforce Apex Classes & Triggers
+Process Automation with Flows
+Role-based Security (FLS, CRUD)
+Developer Console & Change Sets
+Test Coverage: ✅ 100%
+📸 Documentation Includes
+Entity Relationship (ER) Diagram
+UI Screenshots (Order, Product, Restock)
+Trigger/Flow Code
+Test Results & Deployment Logs
+Business Use Case & Phase-wise Implementation
+🚀 How to Deploy
+Clone this repository.
+Authenticate your Salesforce org using:
+sfdx auth:web:login -a RePlastixDev
+Deploy using:
+sfdx force:source:deploy -p force-app
+Run Tests:
+sfdx force:apex:test:run --resultformat human --outputdir test-results
+👤 Author
+Goushik A 
